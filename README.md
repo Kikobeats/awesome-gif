@@ -34,6 +34,7 @@
 ## Make GIF's
 
 * [giflr.com](https://giflr.com)
+* [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF editor, compressor (gifsicle-wasm), background remover, and WebCodecs video-to-GIF converter with zero uploads.
 
 ## License
 
